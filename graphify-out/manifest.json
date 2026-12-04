@@ -130,5 +130,17 @@
     "seen": 1796405949.4100764,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": ""
+  },
+  "scripts/extrair_pdf.py": {
+    "mtime": 1796409776.233422,
+    "seen": 1796410288.6290154,
+    "ast_hash": "b73c132ee73f6723b95b319b8cc59051",
+    "semantic_hash": ""
+  },
+  "05_manuais_sistemas/2026_cartilha_funed_gal_triatomineos.md": {
+    "mtime": 1796410271.943357,
+    "seen": 1796410288.6290154,
+    "ast_hash": "19094cb5327a4ff6cd11b3fe7636e85a",
+    "semantic_hash": ""
   }
 }

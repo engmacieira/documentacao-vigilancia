@@ -1,14 +1,19 @@
 # Graph Report - documentacao-vigilancia  (2026-12-04)
 
 ## Corpus Check
-- 22 files · ~28,089 words
+- 24 files · ~29,305 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
 
 ## Summary
-- 497 nodes · 509 edges · 26 communities (25 shown, 1 thin omitted)
+- 521 nodes · 531 edges · 30 communities (28 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `14bc0293`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - lei_207_2008/README.md
@@ -31,11 +36,14 @@
 - DA POLÍCIA URBANÍSTICA E DE OBRAS
 - DISPOSIÇÕES FINAIS DAS
 - DAS ESTRADAS MUNICIPAIS
-- ADMINISTRAÇÃO DA
+- 3. Cadastro da requisição
 - SEÇÃO IV - DA HIGIENE DOS ESTABELECIMENTOS
 - DO ACONDICIONAMENTO DO LIXO
 - DA EXTINÇÃO DE INSETOS NOCIVOS
 - Base Normativa e Operacional — Vigilância em Saúde de Braúnas-MG
+- SEÇÃO II - DA HIGIENE DOS LOGRADOUROS PÚBLICOS
+- DAS INUMAÇÕES
+- DOS MUROS, CERCAS E ALAMBRADOS
 
 ## God Nodes (most connected - your core abstractions)
 1. `DA HIGIENE DA ALIMENTAÇÃO` - 26 edges
@@ -43,32 +51,35 @@
 3. `CAPÍTULO I - DO ALVARÁ DE LICENÇA DE LOCALIZAÇÃO E DO FUNCIONAMENTO DOS ESTABELECIMENTOS INDUSTRIAIS, COMERCIAIS E PRESTADORES DE SERVIÇOS` - 18 edges
 4. `DOS MEIOS DE PUBLICIDADE` - 17 edges
 5. `DASI INFRAÇÕES E DAS PENALIDADES` - 17 edges
-6. `DA HIGIENE DAS HABITAÇÕES` - 15 edges
-7. `DOSI INFLAMÁVEIS E EXPLOSIVOS` - 15 edges
-8. `DE AREIA E SAIBRO` - 15 edges
-9. `DAS VIAS E LOGRADOUROS PÚBLICOS` - 15 edges
-10. `DO TRANSPORTE E TRÂNSITO PÚBLICOS` - 14 edges
+6. `DE AREIA E SAIBRO` - 15 edges
+7. `DAS VIAS E LOGRADOUROS PÚBLICOS` - 15 edges
+8. `DA HIGIENE DAS HABITAÇÕES` - 15 edges
+9. `DOSI INFLAMÁVEIS E EXPLOSIVOS` - 15 edges
+10. `DA POLÍCIA URBANÍSTICA E DE OBRAS` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
 
-## Communities (26 total, 1 thin omitted)
+## Import Cycles
+- None detected.
+
+## Communities (30 total, 2 thin omitted)
 
 ### Community 0 - "lei_207_2008/README.md"
-Cohesion: 0.06
-Nodes (31): Art. 1º, Art. 2º, Art. 3º, Art. 4º, Art. 5º, CAPÍTULO ÚNICO - DAS DISPOSIÇÕES PRELIMINARES, LEI Nº 207/2008, POLÍCIA ADMINISTRATIVA MUNICIPAL — CÓDIGO DE POSTURAS DO MUNICÍPIO DE BRAÚNAS-MG — LEI MUNICIPAL Nº 207/2008 (+23 more)
+Cohesion: 0.05
+Nodes (38): Art. 1º, Art. 2º, Art. 3º, Art. 4º, Art. 5º, CAPÍTULO ÚNICO - DAS DISPOSIÇÕES PRELIMINARES, LEI Nº 207/2008, POLÍCIA ADMINISTRATIVA MUNICIPAL — CÓDIGO DE POSTURAS DO MUNICÍPIO DE BRAÚNAS-MG — LEI MUNICIPAL Nº 207/2008 (+30 more)
 
 ### Community 1 - "DOS MEIOS DE PUBLICIDADE"
 Cohesion: 0.05
-Nodes (37): Art. 262, Art. 264, Art. 265, Art. 266, Art. 267, Art. 268, Art. 269, Art. 270 (+29 more)
+Nodes (37): ADMINISTRAÇÃO DA, Art. 262, Art. 264, Art. 265, Art. 266, Art. 267, Art. 268, Art. 269 (+29 more)
 
 ### Community 2 - "01_comercio_ambulante_feiras_bancas.md"
 Cohesion: 0.06
 Nodes (34): Art. 232, Art. 233, Art. 234, Art. 235, Art. 236, Art. 237, Art. 238, Art. 239 (+26 more)
 
 ### Community 3 - "DA HIGIENE DAS HABITAÇÕES"
-Cohesion: 0.06
-Nodes (32): Art. 43, Art. 44, Art. 45, Art. 46, Art. 47, Art. 48, Art. 49, Art. 50 (+24 more)
+Cohesion: 0.13
+Nodes (15): Art. 56, Art. 57, Art. 58, Art. 59, Art. 60, Art. 61, Art. 62, Art. 63 (+7 more)
 
 ### Community 4 - "DO TRANSPORTE E TRÂNSITO PÚBLICOS"
 Cohesion: 0.07
@@ -119,8 +130,8 @@ Cohesion: 0.14
 Nodes (13): Art. 23, Art. 24, Art. 25, Art. 26, Art. 27, Art. 28, Art. 29, Art. 30 (+5 more)
 
 ### Community 16 - "CAPÍTULO I - DAS DISPOSIÇÕES GERAIS"
-Cohesion: 0.14
-Nodes (13): Art. 34, Art. 35, Art. 36, Art. 37, Art. 38, Art. 39, Art. 40, Art. 41 (+5 more)
+Cohesion: 0.33
+Nodes (6): Art. 34, Art. 35, Art. 36, Art. 37, Art. 38, CAPÍTULO I - DAS DISPOSIÇÕES GERAIS
 
 ### Community 17 - "DA POLÍCIA URBANÍSTICA E DE OBRAS"
 Cohesion: 0.14
@@ -134,9 +145,9 @@ Nodes (13): Art. 370, Art. 371, Art. 372, Art. 373, Art. 374, Art. 375, Art. 376
 Cohesion: 0.18
 Nodes (11): Art. 199, Art. 200, Art. 201, Art. 202, Art. 203, Art. 204, Art. 205, Art. 206 (+3 more)
 
-### Community 20 - "ADMINISTRAÇÃO DA"
-Cohesion: 0.18
-Nodes (11): ADMINISTRAÇÃO DA, Art. 292, Art. 293, Art. 294, Art. 295, Art. 296, Art. 297, Art. 298 (+3 more)
+### Community 20 - "3. Cadastro da requisição"
+Cohesion: 0.10
+Nodes (19): 1. Sistema GAL, 2. Acesso ao sistema, 3. Cadastro da requisição, 4. Triagem, 5. Consulta do resultado, 6. Referências, Caracterização ambiental, Cartilha: Cadastro de Triatomíneos no GAL Animal (+11 more)
 
 ### Community 21 - "SEÇÃO IV - DA HIGIENE DOS ESTABELECIMENTOS"
 Cohesion: 0.25
@@ -154,23 +165,35 @@ Nodes (8): Art. 225, Art. 226, Art. 227, Art. 228, Art. 229, Art. 230, Art. 231,
 Cohesion: 0.50
 Nodes (3): Base Normativa e Operacional — Vigilância em Saúde de Braúnas-MG, Regra 1: Consulta via Grafo Primeiro, Regra 2: Padrão de Ingestão de Novos Documentos (Leis, NTs, Informativos)
 
+### Community 26 - "SEÇÃO II - DA HIGIENE DOS LOGRADOUROS PÚBLICOS"
+Cohesion: 0.17
+Nodes (12): Art. 45, Art. 46, Art. 47, Art. 48, Art. 49, Art. 50, Art. 51, Art. 52 (+4 more)
+
+### Community 27 - "DAS INUMAÇÕES"
+Cohesion: 0.18
+Nodes (11): Art. 282, Art. 283, Art. 284, Art. 285, Art. 286, Art. 287, Art. 289, Art. 290 (+3 more)
+
+### Community 28 - "DOS MUROS, CERCAS E ALAMBRADOS"
+Cohesion: 0.40
+Nodes (5): Art. 208, Art. 209, Art. 210, Art. 211, DOS MUROS, CERCAS E ALAMBRADOS
+
 ## Knowledge Gaps
-- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `DA HIGIENE DA ALIMENTAÇÃO` connect `DA HIGIENE DA ALIMENTAÇÃO` to `lei_207_2008/README.md`?**
-  _High betweenness centrality (0.097) - this node is a cross-community bridge._
+  _High betweenness centrality (0.089) - this node is a cross-community bridge._
 - **Should `lei_207_2008/README.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.059379217273954114 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.04875886524822695 - nodes in this community are weakly interconnected._
 - **Why does `DOS DIVERTIMENTOS PÚBLICOS` connect `DOS DIVERTIMENTOS PÚBLICOS` to `DO TRANSPORTE E TRÂNSITO PÚBLICOS`?**
-  _High betweenness centrality (0.074) - this node is a cross-community bridge._
+  _High betweenness centrality (0.068) - this node is a cross-community bridge._
 - **Should `DOS MEIOS DE PUBLICIDADE` be split into smaller, more focused modules?**
   _Cohesion score 0.05263157894736842 - nodes in this community are weakly interconnected._
 - **Should `01_comercio_ambulante_feiras_bancas.md` be split into smaller, more focused modules?**
   _Cohesion score 0.05714285714285714 - nodes in this community are weakly interconnected._
 - **Should `DA HIGIENE DAS HABITAÇÕES` be split into smaller, more focused modules?**
-  _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
 - **Should `DO TRANSPORTE E TRÂNSITO PÚBLICOS` be split into smaller, more focused modules?**
   _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._
